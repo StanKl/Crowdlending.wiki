@@ -6,10 +6,7 @@ Password: Soome1234
 
 Test site
 
-Front-end
-http://34.241.210.143/
-
-Back-end
-http://34.241.210.143/admin/
-User: admin
-Password: Admin@123
+Front End: http://54.171.230.181/  
+Back End: http://54.171.230.181/index.php/admin
+admin
+Admin@123
